@@ -1,0 +1,22 @@
+.account-navigation {
+    width: 100%;
+    min-height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+    border-top: 1px solid #D0C5C5;
+    border-bottom: 1px solid #D0C5C5;
+}
+.account-navigation a {
+    color: #84BD00;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    text-decoration: none;
+}
+.account-navigation a:hover { text-decoration: underline; }
+@media (max-width: 650px) {
+    .account-navigation { gap: 12px; flex-wrap: wrap; padding: 12px 5px; }
+    .account-navigation a { font-size: 13px; }
+}

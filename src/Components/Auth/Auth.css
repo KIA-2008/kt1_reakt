@@ -1,0 +1,19 @@
+.account-form {
+    width: min(100% - 36px, 430px);
+    margin: 45px auto;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+}
+.account-form h1 { margin: 0 0 10px; color: #84BD00; text-align: center; font-family: 'Montserrat', sans-serif; }
+.account-form label { font-family: 'Montserrat', sans-serif; font-size: 15px; }
+.account-form input { width: 100%; box-sizing: border-box; padding: 12px; border: 1px solid #d0d0d0; border-radius: 5px; }
+.account-form button { padding: 12px; color: white; background: #84BD00; border: 0; border-radius: 5px; cursor: pointer; }
+.account-form button:disabled { opacity: .6; }
+.account-form p { color: #c33; }
+.account-switch { text-align: center; color: #555 !important; }
+.account-switch a { color: #84BD00; }
